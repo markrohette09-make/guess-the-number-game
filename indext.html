@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PIXEL GUESS</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <h1>GUESS THE NUMBER GAME</h1>
+
+        <p class="subtitle">THE NUMBER CHALLENGE</p>
+
+        <div class="number-box">
+            <p class="question" id="secretDisplay">? ? ?</p>
+            <p>Guess a number from 1 to 100</p>
+        </div>
+
+        <input
+            type="number"
+            id="guessInput"
+            placeholder="Enter your guess"
+            min="1"
+            max="100"
+            disabled
+        >
+
+        <button id="submitBtn" disabled onclick="submitGuess()">
+            SUBMIT GUESS
+        </button>
+
+        <button id="startBtn" onclick="startGame()">
+            START GAME
+        </button>
+
+        <p id="message">Press START GAME to begin!</p>
+
+        <div class="stats">
+
+            <div>
+                <strong>ATTEMPTS</strong>
+                <p id="attempts">0</p>
+            </div>
+
+            <div>
+                <strong>BEST SCORE</strong>
+                <p id="bestScore">--</p>
+            </div>
+
+        </div>
+
+        <div class="instructions">
+            <strong>HOW TO PLAY</strong>
+            <p>⬆ TOO LOW = Guess higher</p>
+            <p>⬇ TOO HIGH = Guess lower</p>
+            <p>★ CORRECT = YOU WIN!</p>
+        </div>
+        <div class="signature">
+            <p>GAME DEVELOPED BY</p>
+            <h3>Hette.p</h3>
+            <small>© 2026 • ALL RIGHTS RESERVED</small>
+        </div>
+    </div>
+
+    <!-- Connect JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
